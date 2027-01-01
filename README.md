@@ -8,6 +8,8 @@
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![Scapy](https://img.shields.io/badge/Scapy-555555?style=flat-square)
 
+**Русский** | [English](README.en.md)
+
 Локальный MVP для нормализации и пакетного анализа событий безопасности.
 SSH-журналы, Windows XML и сохранённые PCAP преобразуются в SecurityEvent.
 Detection Engine проверяет отдельные события по YAML-правилам, Correlation

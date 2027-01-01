@@ -1,5 +1,7 @@
 # Развёртывание и эксплуатация
 
+**Русский** | [English](en/deployment.md)
+
 ## Docker Compose и WSL
 
 Для контейнерного запуска нужны Docker Engine, плагин Compose и доступ к
